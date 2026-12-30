@@ -1,0 +1,9 @@
+{
+  "name": "action-staff",
+  "description": "Ask about church info like attendance and Planning Center, using your church Google account",
+  "version": "1.0.0",
+  "author": { "name": "Action Church" },
+  "homepage": "https://actionstaff.app",
+  "keywords": ["action church", "staff", "planning center", "attendance"],
+  "logo": "assets/logo.png"
+}

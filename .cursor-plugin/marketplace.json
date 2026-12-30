@@ -4,7 +4,7 @@
   "metadata": { "description": "Action Church team apps for Grok" },
   "plugins": [
     {
-      "name": "action-staff",
+      "name": "action-church-staff",
       "source": "action-staff",
       "description": "Ask about church info like attendance and Planning Center, using your church Google account",
       "logo": "action-staff/assets/logo.png"

@@ -1,10 +1,15 @@
 {
   "name": "action-church-team",
-  "owner": { "name": "Action Church" },
-  "metadata": { "description": "Action Church team apps for Grok" },
+  "owner": {
+    "name": "Action Church"
+  },
+  "metadata": {
+    "description": "Action Church team apps for Grok"
+  },
   "plugins": [
     {
       "name": "action-church-staff",
+      "displayName": "Action Staff",
       "source": "action-staff",
       "description": "Ask about church info like attendance and Planning Center, using your church Google account",
       "logo": "action-staff/assets/logo.png"
